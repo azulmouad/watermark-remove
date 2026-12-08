@@ -1,0 +1,29 @@
+# Videos and images stay local
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.PNG
+*.JPG
+*.JPEG
+# Needed by remove_heygen.py
+!heygen_alpha.png
+
+# Local data and generated files
+input/*
+watermark/*
+output/
+models/
+!input/.gitkeep
+!watermark/.gitkeep
+*.local.md
+
+# System
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

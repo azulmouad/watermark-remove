@@ -1,0 +1,5 @@
+opencv-python
+numpy
+imageio-ffmpeg
+# Optional, only for --engine lama (AI fill for solid logos):
+# torch
